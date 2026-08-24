@@ -22,6 +22,7 @@ I'm a passionate **[Artificial and data Science]** with experience in **[web dev
 ![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black)
 ![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
 
+
 ## Featured Projects 💻
 
 ### [Uyir](uyir.anaux.com)
@@ -32,4 +33,5 @@ I'm a passionate **[Artificial and data Science]** with experience in **[web dev
 ## Get in Touch 📬
 
 - **[LinkedIn]**(https://www.linkedin.com/in/m-shandilyan-773842365/)
+- #FFEE00
 - **[Instagram]**(0_0Shan_)
